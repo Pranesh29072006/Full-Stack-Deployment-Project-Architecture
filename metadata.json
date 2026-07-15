@@ -1,0 +1,6 @@
+{
+  "name": "Aura Market",
+  "description": "A premium AI-powered e-commerce catalog featuring an intelligent design stylist assistant, semantic product recommendations, comparison analysis, and high-performance modular layout architectures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
